@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:title" content="Baratona da Ceci!!!">
-<meta property="og:description" content="28/11 · 13h · Encontro no Tantin (R. dos Pinheiros, 987). Vote nos bares até quarta, 18/11!">
+<meta property="og:description" content="Muito obrigado para quem participou! Nos vemos no Carnaval 😘">
 <meta property="og:image" content="https://baratona-da-ceci.vercel.app/arte/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -77,6 +77,10 @@ a{color:inherit}
 .presenca p{font-size:16px}
 .fecho{font-family:var(--f-marker);color:var(--vermelho);font-size:24px;line-height:1.15;transform:rotate(-2deg)}
 .fecho-final{font-size:clamp(34px,10vw,48px);text-align:center;align-self:center;margin:8px 0 -18px}
+.encerramento{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;margin-top:8px}
+.encerramento .cara{width:min(64%,280px);transform:rotate(-4deg)}
+.encerramento .fecho-final{margin:6px 0 0;max-width:16ch}
+.encerramento .ate{font-size:clamp(26px,7.5vw,36px);color:var(--pink);transform:rotate(2deg);margin:0 0 -18px}
 
 .toalha{height:26px;background:repeating-conic-gradient(var(--pink) 0 25%,#F8C8DC 0 50%) 0 0/26px 26px;transform:rotate(-.8deg);box-shadow:0 2px 0 rgba(42,29,34,.12)}
 
@@ -435,7 +439,11 @@ html.sem-rolagem,html.sem-rolagem body{overflow:hidden}
   </section>
 
 
-  <p class="fecho fecho-final">Espero vocês 😘</p>
+  <section class="encerramento" aria-label="Encerramento">
+    <img class="foto foto-rasgada cara" src="/arte/foto-beijo.webp" alt="Ceci mandando um beijo" width="385" height="355" loading="lazy">
+    <p class="fecho fecho-final">Muito obrigado para quem participou! 🍻</p>
+    <p class="fecho ate">Nos vemos no Carnaval 😘</p>
+  </section>
   <footer class="rodape" aria-hidden="true">
     <img src="/arte/onca.webp" alt="" style="width:150px;transform:rotate(-6deg)">
     <img src="/arte/vinil.webp" alt="" style="width:110px;margin-left:-30px;transform:rotate(10deg)">
